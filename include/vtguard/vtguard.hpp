@@ -1,0 +1,16 @@
+#pragma once
+
+#include "pe.hpp"
+#include "disk_image.hpp"
+#include "rtti.hpp"
+#include "vtable.hpp"
+#include "report.hpp"
+#include "writer.hpp"
+#include "code.hpp"
+#include "detect.hpp"
+#include "restore.hpp"
+#include "guard.hpp"
+#include "watchdog.hpp"
+#include "guard_trap.hpp"
+#include "authenticode.hpp"
+#include "dxgi.hpp"
