@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-label="MSVC x64 object and vtable layout">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40.0" y="42.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="21" fill="#1b1b1b" text-anchor="start" font-weight="bold">class Derived : public Base1, public Base2   (MSVC x64)</text>
+<text x="40.0" y="66.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#555" text-anchor="start" font-weight="normal">Two base subobjects, so the object carries two vptrs and there are two vtables.</text>
+<text x="60.0" y="96.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="16" fill="#1b1b1b" text-anchor="start" font-weight="bold">Derived object (heap)</text>
+<path d="M62,112 h246 v48 h-246 z" fill="#e8590c" opacity="0.92"/>
+<path d="M60.5,108.6 Q184.6,109.2 310.1,109.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M58.5,109.8 Q183.9,110.0 308.6,108.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M308.8,109.1 Q309.8,136.8 310.4,163.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M311.5,108.5 Q310.2,135.8 311.1,161.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.4,163.0 Q184.1,161.1 59.0,162.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M310.2,160.6 Q185.3,161.7 58.6,161.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M59.4,162.3 Q60.4,135.8 59.9,109.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M59.2,162.2 Q60.7,136.5 60.1,111.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="185.0" y="141.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#1b1b1b" text-anchor="middle" font-weight="normal">vptr  (Base1 / Derived)</text>
+<text x="52.0" y="141.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">+0x00</text>
+<path d="M62,164 h246 v48 h-246 z" fill="#fcc419" opacity="0.92"/>
+<path d="M61.5,160.8 Q185.6,161.5 309.7,162.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M58.5,162.5 Q184.2,162.0 310.8,162.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M310.6,162.3 Q310.9,187.6 310.3,213.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.9,162.5 Q310.8,189.1 308.6,214.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M311.0,213.3 Q185.4,215.2 59.6,214.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M308.9,212.8 Q183.9,213.9 58.6,214.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M59.7,215.2 Q59.1,187.4 58.7,161.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M61.0,215.2 Q60.1,188.9 59.3,161.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="185.0" y="193.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Base1 data</text>
+<text x="52.0" y="193.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">+0x08</text>
+<path d="M62,216 h246 v48 h-246 z" fill="#e8590c" opacity="0.92"/>
+<path d="M61.5,212.9 Q184.7,214.9 309.0,213.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M60.3,213.2 Q184.4,214.0 308.4,213.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M311.4,214.6 Q309.7,240.2 310.0,266.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M311.3,214.9 Q310.4,238.9 311.2,267.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M308.7,266.4 Q184.7,265.8 58.6,264.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.5,264.6 Q184.3,265.2 58.4,264.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M58.5,267.2 Q59.0,239.7 60.4,212.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M59.6,264.8 Q59.4,239.6 61.1,215.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="185.0" y="245.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#1b1b1b" text-anchor="middle" font-weight="normal">vptr  (Base2)</text>
+<text x="52.0" y="245.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">+0x10</text>
+<path d="M62,268 h246 v48 h-246 z" fill="#fcc419" opacity="0.92"/>
+<path d="M58.7,264.7 Q184.9,266.0 309.5,265.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M58.5,267.4 Q185.8,265.2 310.1,264.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M310.1,267.5 Q310.1,290.9 311.2,318.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M308.9,266.9 Q309.4,291.7 310.1,318.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M311.0,319.6 Q184.6,317.3 61.1,319.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.1,318.1 Q185.8,318.6 59.5,316.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M59.2,318.6 Q58.9,291.5 61.5,265.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M61.5,317.6 Q61.0,293.2 59.1,265.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="185.0" y="297.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Base2 data</text>
+<text x="52.0" y="297.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">+0x18</text>
+<path d="M62,320 h246 v48 h-246 z" fill="#ffd8a8" opacity="0.92"/>
+<path d="M60.4,319.3 Q184.3,317.3 311.1,317.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M58.7,318.5 Q185.4,318.7 311.3,318.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.0,318.9 Q310.6,343.9 309.5,371.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.7,319.4 Q311.1,343.8 310.7,368.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M311.3,371.0 Q184.1,369.2 58.9,371.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.5,370.2 Q186.2,370.4 58.8,368.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M60.1,371.4 Q61.1,344.4 59.8,319.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M59.2,369.3 Q60.8,343.3 59.2,318.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="185.0" y="349.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Derived data</text>
+<text x="52.0" y="349.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">+0x20</text>
+<text x="60.0" y="398.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#e8590c" text-anchor="start" font-weight="normal">Base1 subobject = +0x00..+0x0F</text>
+<text x="60.0" y="418.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#e8590c" text-anchor="start" font-weight="normal">Base2 subobject = +0x10..+0x1F</text>
+<text x="60.0" y="438.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#e8590c" text-anchor="start" font-weight="normal">a base's offset comes from the RTTI</text>
+<text x="60.0" y="458.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#e8590c" text-anchor="start" font-weight="normal">BaseClassDescriptor (mdisp/pdisp/vdisp)</text>
+<text x="500.0" y="80.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="start" font-weight="bold">Derived::`vftable'{for `Base1'}</text>
+<path d="M502,94 h296 v36 h-296 z" fill="#37b24d" opacity="0.92"/>
+<path d="M498.8,93.3 Q649.4,91.8 799.5,91.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.7,93.3 Q650.2,93.0 800.0,92.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.8,91.0 Q800.1,110.8 798.4,133.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.7,92.2 Q799.2,111.9 799.4,132.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M798.7,132.2 Q650.1,132.7 499.2,131.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.2,132.8 Q650.7,132.0 501.3,131.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M500.0,132.6 Q500.3,112.0 499.8,92.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M500.6,133.2 Q499.9,113.1 501.4,91.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="116.5" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">&amp;CompleteObjectLocator (offset 0)</text>
+<text x="492.0" y="117.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[-1]</text>
+<text x="808.0" y="117.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#2b8a3e" text-anchor="start" font-weight="normal">-8</text>
+<path d="M502,134 h296 v36 h-296 z" fill="#69db7c" opacity="0.92"/>
+<path d="M501.1,130.8 Q650.1,133.1 798.8,131.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.6,132.5 Q649.0,131.4 800.9,133.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.5,130.9 Q799.2,152.5 801.2,173.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.7,132.0 Q799.3,153.1 801.6,173.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.0,171.5 Q649.2,171.8 499.0,171.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.2,171.8 Q650.5,170.8 498.5,171.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.6,173.6 Q500.3,152.0 500.9,133.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.5,172.9 Q499.1,151.4 499.3,130.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="156.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Derived::~Derived (deleting dtor)</text>
+<text x="492.0" y="157.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[0]</text>
+<text x="808.0" y="157.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#2b8a3e" text-anchor="start" font-weight="normal">+0</text>
+<path d="M502,174 h296 v36 h-296 z" fill="#a9e34b" opacity="0.92"/>
+<path d="M501.0,171.2 Q649.8,173.0 798.9,173.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.7,170.6 Q650.2,172.5 800.6,171.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.4,173.0 Q799.0,193.1 798.7,213.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.9,171.5 Q799.0,192.9 800.2,213.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.1,211.2 Q649.4,211.1 498.8,210.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.4,211.4 Q648.9,211.3 500.8,211.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.5,210.5 Q500.0,191.2 499.2,170.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.0,211.9 Q500.6,192.1 501.4,170.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="196.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Base1::foo  (overridden in Derived)</text>
+<text x="492.0" y="197.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[1]</text>
+<text x="808.0" y="197.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#2b8a3e" text-anchor="start" font-weight="normal">+8</text>
+<path d="M502,214 h296 v36 h-296 z" fill="#69db7c" opacity="0.92"/>
+<path d="M500.0,213.1 Q650.8,211.8 799.7,212.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.5,213.1 Q650.5,213.2 800.7,212.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M798.6,210.8 Q799.8,231.6 798.6,252.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M798.7,213.1 Q799.4,231.2 801.2,252.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.3,251.9 Q649.5,251.4 498.9,251.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M801.5,252.2 Q649.4,253.1 499.2,253.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.4,251.6 Q499.5,231.7 499.9,212.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.4,251.2 Q499.3,232.0 498.7,211.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="236.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Base1::bar</text>
+<text x="492.0" y="237.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[2]</text>
+<text x="808.0" y="237.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#2b8a3e" text-anchor="start" font-weight="normal">+16</text>
+<path d="M502,254 h296 v36 h-296 z" fill="#a9e34b" opacity="0.92"/>
+<path d="M499.4,251.1 Q648.9,250.9 800.3,252.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M500.7,253.2 Q650.6,252.4 799.6,251.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.7,252.5 Q801.2,271.2 798.5,293.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.7,253.0 Q800.9,272.3 798.8,292.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M801.0,293.0 Q650.0,292.8 500.3,293.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.1,290.5 Q650.4,292.5 498.8,291.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M500.2,292.4 Q499.1,272.8 500.4,252.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M501.0,292.8 Q500.0,270.8 500.0,252.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="276.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Derived::baz</text>
+<text x="492.0" y="277.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[3]</text>
+<text x="808.0" y="277.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#2b8a3e" text-anchor="start" font-weight="normal">+24</text>
+<text x="500.0" y="346.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="start" font-weight="bold">Derived::`vftable'{for `Base2'}</text>
+<path d="M502,360 h296 v36 h-296 z" fill="#37b24d" opacity="0.92"/>
+<path d="M500.8,357.2 Q650.4,357.0 798.6,357.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M500.8,359.5 Q650.6,357.3 800.0,357.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.9,358.4 Q799.9,378.4 800.5,396.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.8,357.4 Q799.2,377.4 800.2,396.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.6,398.6 Q648.9,397.4 500.6,397.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.9,396.8 Q650.0,397.9 501.3,397.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M498.5,397.9 Q501.1,379.0 501.0,359.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.1,399.4 Q499.9,377.4 499.1,358.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="382.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">&amp;CompleteObjectLocator (offset 0x10)</text>
+<text x="492.0" y="383.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[-1]</text>
+<path d="M502,400 h296 v36 h-296 z" fill="#69db7c" opacity="0.92"/>
+<path d="M501.4,396.8 Q649.1,398.1 801.0,398.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.1,399.3 Q650.9,398.5 800.0,396.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.8,397.4 Q798.8,418.0 798.9,437.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M798.4,398.8 Q799.6,418.8 801.1,436.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M801.3,437.3 Q651.0,438.5 499.6,437.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.6,437.8 Q651.2,438.2 499.3,436.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.3,439.4 Q499.0,418.8 499.2,397.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.6,439.5 Q500.0,417.3 501.2,399.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="422.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">[thunk]: sub rcx,16 ; jmp ~Derived</text>
+<text x="492.0" y="423.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[0]</text>
+<path d="M502,440 h296 v36 h-296 z" fill="#a9e34b" opacity="0.92"/>
+<path d="M501.4,438.2 Q650.3,439.0 800.7,436.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M500.8,438.5 Q650.6,437.9 799.3,436.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.9,437.5 Q801.0,457.1 799.4,478.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.5,437.4 Q801.1,457.4 800.2,477.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.1,479.3 Q649.2,477.2 500.0,477.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M799.8,476.8 Q651.0,479.2 499.0,476.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.2,477.2 Q499.6,457.0 500.2,439.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M499.7,478.1 Q500.6,457.8 499.6,437.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="650.0" y="462.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">Base2::qux  (overridden in Derived)</text>
+<text x="492.0" y="463.0" font-family="'Cascadia Mono','Consolas','Menlo',monospace" font-size="12" fill="#1b1b1b" text-anchor="end" font-weight="normal">[1]</text>
+<path d="M309.1,135.6 Q394.8,132.7 474.0,152.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M310.0,136.3 Q394.4,133.0 474.0,152.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M458.0,155.1 Q465.6,153.0 475.5,153.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M456.8,155.9 Q467.1,152.5 475.3,151.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M460.8,143.9 Q467.8,146.0 475.0,153.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M459.9,141.4 Q468.7,146.6 474.1,152.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M310.9,240.4 Q384.3,332.3 474.0,406.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M309.9,240.1 Q381.9,332.3 474.0,406.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M459.1,401.1 Q465.7,404.9 472.8,405.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M457.3,400.3 Q466.6,404.3 474.1,406.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M467.2,390.1 Q470.2,398.2 473.4,405.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M468.1,391.6 Q471.6,399.2 473.2,405.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="322.0" y="130.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">vptr points at [0],</text>
+<text x="322.0" y="147.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">one slot past the COL</text>
+<path d="M932,94 h246 v82 h-246 z" fill="#e7f5ff" opacity="0.92"/>
+<path d="M929.4,90.5 Q1056.1,92.5 1180.0,92.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M930.5,93.4 Q1054.8,91.4 1179.1,90.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1180.6,91.0 Q1179.6,134.8 1181.0,178.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1181.5,91.4 Q1180.0,134.3 1181.0,177.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.3,179.4 Q1054.3,178.6 930.0,177.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1180.5,179.4 Q1054.3,177.8 928.9,177.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M928.9,176.6 Q929.3,136.1 928.6,91.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M930.7,179.6 Q931.0,135.9 931.4,91.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1055.0" y="124.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">CompleteObjectLocator</text>
+<text x="1055.0" y="139.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">signature=1  offset=0</text>
+<text x="1055.0" y="154.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">RVAs: pTypeDescriptor, pSelf</text>
+<path d="M932,354 h246 v82 h-246 z" fill="#e7f5ff" opacity="0.92"/>
+<path d="M930.8,350.5 Q1054.2,353.0 1180.5,351.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M928.9,350.4 Q1054.7,351.6 1179.3,351.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1181.5,351.1 Q1181.1,394.1 1179.5,439.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1178.6,351.9 Q1180.8,394.8 1179.6,439.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1181.3,436.5 Q1054.3,437.7 929.7,439.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1178.5,436.6 Q1055.6,436.9 931.3,437.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M929.5,437.3 Q930.6,396.0 931.5,352.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M929.4,437.3 Q929.4,395.5 928.4,352.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1055.0" y="384.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">CompleteObjectLocator</text>
+<text x="1055.0" y="399.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">signature=1  offset=0x10</text>
+<text x="1055.0" y="414.2" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">RVAs: pTypeDescriptor, pSelf</text>
+<path d="M932,302 h246 v56 h-246 z" fill="#f3f0ff" opacity="0.92"/>
+<path d="M931.4,298.5 Q1056.0,300.3 1179.1,299.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M929.6,299.2 Q1056.1,301.1 1179.8,300.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1181.0,300.8 Q1181.0,329.2 1181.0,360.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.4,299.6 Q1180.3,329.6 1180.9,358.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.2,358.6 Q1054.3,360.6 928.5,360.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1181.2,361.6 Q1054.6,361.2 929.2,358.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M930.7,359.8 Q929.0,330.0 929.1,299.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M930.8,361.1 Q930.3,330.4 930.5,298.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1055.0" y="326.4" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">TypeDescriptor</text>
+<text x="1055.0" y="342.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">.?AVDerived@@</text>
+<path d="M800.7,111.6 Q865.3,115.5 930.0,120.0" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.5,111.4 Q864.0,115.0 930.0,120.0" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M915.3,125.1 Q921.7,123.7 929.7,121.6" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M916.0,126.1 Q922.5,122.2 931.6,118.7" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M916.9,113.9 Q922.8,117.1 928.5,119.3" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M917.3,112.9 Q922.0,115.6 931.4,119.6" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.7,377.9 Q864.0,384.1 930.0,388.0" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M800.9,377.2 Q865.4,383.5 930.0,388.0" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M913.8,392.4 Q921.8,390.4 929.2,388.3" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M913.4,392.8 Q922.8,390.0 930.6,387.0" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M916.9,380.5 Q922.5,383.5 928.6,386.7" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M916.4,379.1 Q922.7,384.3 928.9,388.6" fill="none" stroke="#4dabf7" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M979.8,177.6 Q979.2,240.8 980.0,300.0" fill="none" stroke="#9775fa" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M979.6,178.1 Q979.4,238.7 980.0,300.0" fill="none" stroke="#9775fa" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M973.0,284.4 Q977.6,293.9 980.7,299.1" fill="none" stroke="#9775fa" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M973.2,286.4 Q975.6,293.7 979.7,301.2" fill="none" stroke="#9775fa" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M985.0,285.6 Q983.2,291.9 980.5,301.3" fill="none" stroke="#9775fa" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M986.1,285.4 Q982.3,293.0 978.9,299.3" fill="none" stroke="#9775fa" stroke-width="2.0" stroke-linecap="round"/>
+<text x="905.0" y="470.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#d6336c" text-anchor="start" font-weight="normal">Two versions of the destructor:</text>
+<text x="905.0" y="490.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#d6336c" text-anchor="start" font-weight="normal">the real one, and an adjustor thunk</text>
+<text x="905.0" y="510.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="15" fill="#d6336c" text-anchor="start" font-weight="normal">that fixes `this` by -16 first.</text>
+<path d="M900.0,472.9 Q911.2,303.0 836.0,152.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M900.6,472.9 Q911.6,301.5 836.0,152.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M848.4,160.6 Q843.3,158.2 837.4,151.6" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M849.5,161.0 Q843.2,157.3 836.9,151.1" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M837.9,167.0 Q836.2,160.8 835.1,151.7" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M835.6,167.2 Q836.4,159.7 836.7,153.3" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M899.1,500.1 Q862.1,460.3 836.0,414.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M900.7,499.2 Q861.5,462.3 836.0,414.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M848.3,424.2 Q842.6,418.5 835.8,414.5" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M847.0,424.3 Q842.1,418.8 836.0,413.2" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M836.8,428.9 Q837.1,422.7 835.9,412.7" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M835.7,429.8 Q835.6,421.8 836.0,412.5" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<text x="40.0" y="760.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#555" text-anchor="start" font-weight="normal">vtguard reads vptr-8 to reach the COL; the demo proves this on a real std::runtime_error vtable at run time.</text>
+</svg>

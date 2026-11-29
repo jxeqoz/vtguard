@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 620" width="1260" height="620" role="img" aria-label="Entry patch, vptr swap and inline hook">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40.0" y="42.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="20" fill="#1b1b1b" text-anchor="start" font-weight="bold">Three ways a cheat redirects a virtual call</text>
+<text x="40.0" y="98.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="16" fill="#d6336c" text-anchor="start" font-weight="bold">A. entry patch</text>
+<path d="M42,136 h116 v38 h-116 z" fill="#e8590c" opacity="0.92"/>
+<path d="M41.3,132.7 Q101.0,135.1 160.3,133.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M39.0,133.8 Q100.1,133.1 159.1,133.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M160.7,133.7 Q158.9,154.0 160.0,176.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M160.9,134.3 Q159.7,153.9 160.5,176.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M160.8,175.6 Q101.1,175.7 40.2,176.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M159.9,176.7 Q99.6,175.0 40.3,175.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M39.0,175.4 Q40.3,154.2 41.0,133.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M38.5,175.3 Q39.1,154.0 40.2,135.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="100.0" y="159.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">vptr</text>
+<path d="M42,178 h116 v38 h-116 z" fill="#fcc419" opacity="0.92"/>
+<path d="M39.3,175.4 Q99.6,175.7 160.9,176.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M40.9,176.7 Q99.4,175.1 161.1,175.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M160.3,177.4 Q160.1,198.0 158.9,219.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M158.5,177.0 Q158.9,196.8 160.6,219.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M160.1,219.6 Q100.7,219.1 40.8,217.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M159.0,216.6 Q101.1,217.7 39.9,217.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M39.1,216.7 Q41.0,198.1 40.1,174.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M39.2,217.7 Q40.1,197.8 41.3,175.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="100.0" y="201.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">fields</text>
+<text x="200.0" y="124.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="start" font-weight="bold">.rdata made RW, then patched</text>
+<path d="M202,136 h156 v34 h-156 z" fill="#37b24d" opacity="0.92"/>
+<path d="M201.0,135.3 Q279.6,134.9 360.6,133.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M200.4,133.2 Q280.5,134.8 359.3,133.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M360.2,135.0 Q360.7,153.1 358.7,172.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M361.1,133.2 Q359.6,153.1 361.4,170.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M359.2,172.2 Q280.1,172.1 199.9,171.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M359.6,172.9 Q280.5,170.8 198.9,173.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M199.0,171.8 Q199.3,153.4 199.8,132.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M200.6,172.1 Q200.5,153.0 200.2,134.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="280.0" y="157.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">&amp;COL</text>
+<path d="M202,174 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M198.7,173.2 Q279.5,173.0 361.2,172.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M200.3,171.3 Q280.7,172.4 359.4,171.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M359.5,171.6 Q359.5,192.1 359.7,211.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M359.2,171.3 Q359.9,191.1 358.7,209.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M360.0,208.8 Q279.4,210.8 199.9,208.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M361.1,209.2 Q280.2,209.9 201.1,209.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M198.5,211.0 Q201.2,191.3 199.3,171.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M198.7,210.8 Q199.2,191.8 199.7,172.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="280.0" y="195.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">~Derived</text>
+<path d="M202,212 h156 v34 h-156 z" fill="#d6336c" opacity="0.92"/>
+<path d="M201.3,210.5 Q279.5,209.0 358.9,211.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M198.5,210.4 Q281.0,209.2 358.8,210.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M360.2,210.9 Q359.9,229.5 361.0,248.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M358.8,208.7 Q360.2,228.6 361.1,247.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M360.4,248.1 Q279.8,247.6 201.1,247.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M360.8,249.4 Q279.7,248.4 199.4,249.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M198.8,247.6 Q201.2,230.2 200.9,211.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M200.7,248.8 Q198.9,228.7 200.1,209.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="280.0" y="233.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="normal">method0</text>
+<path d="M202,250 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M199.4,247.8 Q279.8,246.9 361.0,248.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M199.4,248.5 Q279.8,247.4 359.8,247.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M361.5,248.1 Q360.8,267.2 360.4,285.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M361.5,248.5 Q360.3,268.0 359.8,284.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M359.6,284.6 Q280.8,285.7 198.5,285.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M360.7,286.5 Q281.1,286.6 199.3,284.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M200.3,286.0 Q200.2,266.0 200.1,246.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M198.9,286.5 Q199.0,266.9 199.4,248.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="280.0" y="271.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method1</text>
+<path d="M160.5,155.2 Q180.1,171.8 200.0,191.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M159.7,156.0 Q179.1,172.1 200.0,191.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M185.7,185.4 Q192.4,188.6 201.5,189.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M186.1,185.0 Q193.1,188.7 200.6,192.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M194.9,177.9 Q197.2,182.8 198.8,192.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M194.5,177.1 Q195.7,182.7 201.5,191.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M212,352 h156 v52 h-156 z" fill="#ffe3e3" opacity="0.92"/>
+<path d="M210.2,351.6 Q290.0,349.5 370.5,351.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M210.7,348.6 Q289.3,350.6 371.0,349.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M370.5,348.9 Q369.3,376.9 371.5,404.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M370.2,350.2 Q370.7,378.6 371.0,406.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M369.5,406.3 Q289.1,406.7 210.0,407.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M368.7,405.4 Q289.8,406.8 210.5,406.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M211.0,406.9 Q210.8,377.3 208.9,348.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M210.4,405.8 Q210.2,379.1 210.0,351.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="290.0" y="374.4" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">attacker.dll</text>
+<text x="290.0" y="390.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">hooked fn</text>
+<path d="M350.0,240.1 Q335.4,296.7 320.0,350.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M350.6,240.7 Q334.1,295.4 320.0,350.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M319.0,335.5 Q319.6,342.6 318.8,350.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M317.6,335.7 Q318.4,341.4 320.9,348.7" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M331.4,337.5 Q324.5,343.5 318.9,350.2" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M330.4,339.2 Q324.5,342.7 320.9,350.8" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<text x="40.0" y="470.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">seen by: entry outside module,</text>
+<text x="40.0" y="489.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">snapshot diff, disk diff</text>
+<text x="40.0" y="512.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#37b24d" text-anchor="start" font-weight="normal">fix: write the slot back</text>
+<text x="450.0" y="98.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="16" fill="#d6336c" text-anchor="start" font-weight="bold">B. vptr swap / shadow VMT</text>
+<path d="M452,136 h116 v38 h-116 z" fill="#d6336c" opacity="0.92"/>
+<path d="M450.4,134.8 Q509.2,134.1 569.8,132.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M450.8,133.9 Q511.0,133.4 570.9,133.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M569.9,134.9 Q569.0,154.8 569.7,176.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M569.0,135.2 Q569.7,155.6 571.4,174.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M570.6,174.7 Q510.9,176.7 450.7,176.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M571.4,176.4 Q510.3,177.1 451.4,174.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M450.1,177.4 Q449.5,155.1 450.4,134.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M449.7,176.8 Q450.3,156.1 450.3,133.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="510.0" y="159.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">vptr</text>
+<path d="M452,178 h116 v38 h-116 z" fill="#fcc419" opacity="0.92"/>
+<path d="M448.4,175.5 Q509.6,175.2 569.4,174.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M451.4,176.9 Q510.0,175.6 570.5,177.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M570.4,175.1 Q569.5,196.1 571.6,217.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M568.7,176.4 Q570.9,196.4 570.6,217.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M570.6,219.5 Q511.0,219.1 451.5,216.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M570.7,217.5 Q510.6,218.6 450.1,218.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M449.6,217.4 Q450.8,195.9 450.9,174.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M448.8,217.8 Q448.9,196.1 451.2,175.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="510.0" y="201.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">fields</text>
+<text x="610.0" y="124.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="start" font-weight="bold">heap copy of the table</text>
+<path d="M612,136 h156 v34 h-156 z" fill="#37b24d" opacity="0.92"/>
+<path d="M609.5,134.2 Q689.0,134.4 770.8,133.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.1,134.8 Q690.6,134.3 771.3,134.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.9,134.9 Q769.5,153.0 770.7,173.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.4,132.5 Q770.8,153.1 769.9,172.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M769.8,171.1 Q691.0,172.8 611.2,172.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.2,172.2 Q689.3,170.9 608.8,173.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.0,171.2 Q610.2,153.6 610.1,133.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.9,170.8 Q610.3,152.8 609.1,133.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="157.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">&amp;COL</text>
+<path d="M612,174 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M611.5,173.2 Q688.8,171.8 769.0,173.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.4,171.3 Q689.3,171.4 769.0,170.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.3,170.5 Q769.2,190.3 770.1,209.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M769.6,172.8 Q770.5,189.8 768.5,209.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.4,208.7 Q689.6,210.0 611.2,209.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M768.7,209.0 Q690.7,209.1 608.7,209.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.1,210.1 Q609.1,190.0 610.0,172.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M608.5,210.5 Q610.7,189.9 608.4,172.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="195.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">~Derived</text>
+<path d="M612,212 h156 v34 h-156 z" fill="#d6336c" opacity="0.92"/>
+<path d="M608.4,209.7 Q690.3,210.8 769.4,210.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.5,210.2 Q688.9,210.6 770.5,211.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.0,208.7 Q770.8,229.8 770.9,249.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.5,210.4 Q770.5,228.6 769.4,248.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.3,246.6 Q689.3,247.4 611.2,247.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.3,247.1 Q690.2,248.5 608.7,248.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M608.8,246.7 Q609.3,228.8 610.2,208.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M608.7,249.0 Q609.4,228.7 611.3,208.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="233.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="normal">method0</text>
+<path d="M612,250 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M610.7,246.6 Q690.7,247.2 770.8,249.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M609.5,249.2 Q689.4,247.2 770.9,246.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.5,249.5 Q771.0,267.6 768.9,286.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.1,247.1 Q768.9,266.3 769.1,285.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.3,286.2 Q689.9,287.0 610.7,285.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.0,285.8 Q690.7,286.6 610.1,284.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.4,287.3 Q609.9,267.3 609.5,248.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.6,285.5 Q610.9,268.1 611.2,246.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="271.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method1</text>
+<text x="610.0" y="340.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="start" font-weight="bold">.rdata (original, untouched)</text>
+<path d="M612,352 h156 v34 h-156 z" fill="#37b24d" opacity="0.92"/>
+<path d="M611.2,350.4 Q690.2,349.9 769.0,348.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.9,349.6 Q688.9,350.6 769.1,350.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M769.5,349.4 Q769.3,369.1 770.6,387.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.4,348.9 Q769.6,369.2 769.4,387.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.0,387.0 Q689.6,388.0 610.7,387.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.3,387.0 Q690.2,388.0 610.4,387.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M609.7,389.6 Q610.7,369.2 609.0,348.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M608.7,388.8 Q609.1,369.5 608.7,349.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="373.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">&amp;COL</text>
+<path d="M612,390 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M609.8,389.6 Q690.3,386.8 770.7,387.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.0,387.5 Q691.0,388.2 769.6,388.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M768.9,387.7 Q770.6,407.5 769.4,425.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M768.9,387.5 Q769.1,407.6 768.5,426.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.4,427.6 Q690.3,425.0 610.8,427.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M769.3,425.2 Q690.5,424.9 608.5,426.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.8,425.1 Q610.2,406.7 609.3,386.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.0,426.8 Q609.4,407.8 611.2,388.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="411.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">~Derived</text>
+<path d="M612,428 h156 v34 h-156 z" fill="#a9e34b" opacity="0.92"/>
+<path d="M608.7,425.7 Q689.7,427.1 771.2,426.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.8,426.7 Q689.6,426.8 769.3,426.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.0,427.4 Q770.4,445.8 770.7,463.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.4,425.4 Q770.2,444.3 771.6,463.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M769.6,464.3 Q690.7,464.8 609.1,463.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.0,462.9 Q689.9,464.5 610.5,464.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M611.2,464.5 Q610.1,444.9 610.5,426.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M610.6,463.8 Q609.8,444.8 608.6,425.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="449.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method0</text>
+<path d="M612,466 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M609.5,463.6 Q688.9,462.9 769.9,463.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M609.3,463.2 Q689.4,463.9 770.0,464.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M769.8,465.3 Q768.9,481.8 770.4,501.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.0,465.1 Q771.1,483.4 768.5,501.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M771.3,500.6 Q690.7,501.7 611.4,502.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M770.1,501.9 Q689.8,502.8 609.0,502.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M608.7,500.5 Q609.2,482.5 609.4,462.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M608.5,501.9 Q609.9,482.6 609.3,463.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="690.0" y="487.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method1</text>
+<path d="M570.1,154.7 Q588.2,174.7 610.0,191.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M570.9,154.5 Q590.6,173.3 610.0,191.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M594.0,185.4 Q601.8,188.6 609.9,189.5" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M595.6,185.5 Q601.7,189.7 611.6,190.5" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M604.8,176.2 Q607.6,183.3 611.2,189.8" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M604.4,177.5 Q606.5,183.3 608.8,190.7" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M509.3,219.1 Q558.5,311.3 610.0,406.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M509.6,219.9 Q561.6,313.6 610.0,406.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M596.8,395.9 Q604.3,400.7 609.1,404.5" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M595.9,396.2 Q603.1,402.1 609.1,406.8" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M609.5,389.9 Q608.3,398.0 608.9,407.2" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M609.8,391.3 Q608.3,399.0 611.2,405.6" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<text x="450.0" y="520.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">RTTI is fooled (COL copied too).</text>
+<text x="450.0" y="539.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">seen by: vptr not in any image.</text>
+<text x="450.0" y="558.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#37b24d" text-anchor="start" font-weight="normal">fix: genuine vtable via RTTI on disk</text>
+<text x="860.0" y="98.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="16" fill="#d6336c" text-anchor="start" font-weight="bold">C. inline hook (vtable clean)</text>
+<path d="M862,136 h116 v38 h-116 z" fill="#e8590c" opacity="0.92"/>
+<path d="M860.3,133.6 Q920.3,133.9 981.1,133.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M858.6,135.2 Q920.1,133.0 979.5,133.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M978.9,134.1 Q981.2,155.5 979.9,176.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M981.4,134.3 Q979.5,154.5 980.2,176.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M980.9,175.9 Q920.6,175.2 858.9,175.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M981.3,176.0 Q921.2,176.8 860.4,175.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M859.5,177.5 Q860.6,155.1 860.0,132.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M859.3,175.8 Q860.8,154.0 859.1,133.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="920.0" y="159.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">vptr</text>
+<path d="M862,178 h116 v38 h-116 z" fill="#fcc419" opacity="0.92"/>
+<path d="M860.5,176.6 Q919.9,176.1 978.6,175.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M859.9,177.1 Q919.1,175.6 978.4,177.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M981.1,177.6 Q979.2,197.6 980.2,216.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M980.6,177.5 Q979.5,196.8 981.2,216.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M979.1,218.3 Q919.1,218.4 860.0,218.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M979.3,217.6 Q919.6,219.0 858.9,217.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M858.5,217.2 Q859.1,197.3 861.0,177.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M861.0,218.5 Q859.6,197.6 860.4,176.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="920.0" y="201.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">fields</text>
+<text x="1020.0" y="124.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="start" font-weight="bold">.rdata (clean)</text>
+<path d="M1022,136 h156 v34 h-156 z" fill="#37b24d" opacity="0.92"/>
+<path d="M1019.2,133.1 Q1099.6,133.6 1180.0,134.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1018.5,133.1 Q1099.3,133.0 1178.9,134.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1180.5,133.7 Q1180.7,153.1 1178.6,172.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.4,134.6 Q1180.6,152.2 1180.7,170.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1180.1,173.0 Q1099.7,171.7 1018.9,171.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.0,172.9 Q1101.0,171.2 1020.4,171.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1020.5,171.2 Q1019.9,151.9 1019.8,135.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1019.5,171.3 Q1020.0,152.7 1020.4,134.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1100.0" y="157.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">&amp;COL</text>
+<path d="M1022,174 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M1019.7,170.9 Q1099.1,170.8 1180.3,170.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1021.5,171.4 Q1100.0,171.9 1179.2,171.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.2,172.7 Q1180.4,190.4 1180.1,208.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.3,172.1 Q1180.8,190.1 1179.9,210.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.0,208.8 Q1099.2,210.4 1020.6,210.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.0,210.2 Q1099.1,208.9 1018.5,211.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1021.0,209.6 Q1018.8,191.6 1021.0,171.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1021.1,210.9 Q1020.7,191.2 1020.9,173.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1100.0" y="195.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">~Derived</text>
+<path d="M1022,212 h156 v34 h-156 z" fill="#a9e34b" opacity="0.92"/>
+<path d="M1018.9,210.8 Q1099.4,208.9 1180.1,210.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1021.4,210.2 Q1099.9,208.9 1180.3,210.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1180.1,211.0 Q1180.9,228.9 1178.9,249.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1178.9,210.0 Q1180.3,228.6 1179.3,246.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1181.3,248.8 Q1100.8,248.6 1019.7,249.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.9,248.6 Q1099.4,247.4 1018.7,246.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1020.8,247.9 Q1021.0,227.8 1021.5,211.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1020.6,247.2 Q1019.9,229.1 1018.5,211.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1100.0" y="233.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method0</text>
+<path d="M1022,250 h156 v34 h-156 z" fill="#69db7c" opacity="0.92"/>
+<path d="M1020.1,246.6 Q1100.1,248.7 1178.7,247.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1019.3,247.8 Q1101.1,248.8 1181.5,248.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1178.9,248.2 Q1179.6,267.1 1178.6,286.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1180.8,248.0 Q1179.1,265.9 1178.9,285.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.3,285.9 Q1100.9,285.7 1021.3,286.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1179.5,287.4 Q1099.9,286.3 1019.3,285.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1020.9,286.5 Q1020.0,267.7 1018.4,249.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1019.0,285.1 Q1021.0,266.1 1018.8,246.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1100.0" y="271.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method1</text>
+<path d="M980.0,155.4 Q999.9,173.2 1020.0,191.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M980.4,155.6 Q1001.9,173.8 1020.0,191.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1004.1,185.1 Q1012.4,187.5 1021.5,191.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1004.5,186.5 Q1011.5,188.1 1021.5,190.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1014.8,176.4 Q1017.2,183.5 1020.9,191.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1013.2,176.2 Q1017.3,184.3 1020.4,191.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1012,352 h206 v56 h-206 z" fill="#ffe3e3" opacity="0.92"/>
+<path d="M1010.0,350.0 Q1115.2,349.7 1219.6,349.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.9,348.7 Q1114.0,349.0 1219.6,351.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1220.6,351.4 Q1219.8,381.0 1220.5,411.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1218.4,351.5 Q1220.7,379.0 1219.5,410.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1220.1,409.5 Q1116.1,411.2 1010.3,410.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1218.4,409.6 Q1114.0,410.7 1011.1,411.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.9,409.8 Q1010.9,380.9 1009.9,350.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.9,408.5 Q1009.3,379.7 1010.2,348.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1115.0" y="376.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">48 B8 &lt;imm64&gt; FF E0</text>
+<text x="1115.0" y="391.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">method0 prologue</text>
+<path d="M1150.1,289.1 Q1131.2,319.8 1115.0,350.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1150.5,291.0 Q1133.6,321.3 1115.0,350.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1116.9,335.6 Q1115.7,342.1 1116.1,348.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1118.0,335.5 Q1116.3,342.6 1114.7,349.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1129.2,341.4 Q1120.9,344.6 1116.1,349.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1128.0,340.1 Q1122.1,344.2 1114.4,351.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1012,452 h206 v42 h-206 z" fill="#ffe3e3" opacity="0.92"/>
+<path d="M1010.5,451.6 Q1113.8,451.1 1219.7,451.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1010.4,449.2 Q1115.1,450.2 1220.3,449.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1218.5,451.3 Q1218.9,473.5 1219.1,497.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1219.5,450.6 Q1219.5,473.5 1219.0,495.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1221.3,495.6 Q1114.4,497.2 1011.5,497.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1219.1,495.5 Q1114.1,496.3 1009.4,495.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.5,494.9 Q1010.2,472.3 1009.3,450.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.8,494.5 Q1009.5,474.1 1009.2,450.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1115.0" y="477.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">attacker.dll</text>
+<path d="M1109.6,409.8 Q1111.0,430.7 1110.0,450.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1109.5,410.8 Q1109.4,430.3 1110.0,450.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1103.7,435.4 Q1106.4,443.3 1109.0,448.6" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1104.8,435.1 Q1106.2,443.5 1108.6,449.0" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1116.3,434.0 Q1114.3,441.8 1110.0,449.5" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1116.5,436.5 Q1114.4,443.9 1110.6,449.9" fill="none" stroke="#d6336c" stroke-width="2.0" stroke-linecap="round"/>
+<text x="860.0" y="530.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">seen by: code bytes vs disk</text>
+<text x="860.0" y="549.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#37b24d" text-anchor="start" font-weight="normal">fix: copy the relocated bytes back</text>
+</svg>

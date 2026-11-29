@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 620" width="1260" height="620" role="img" aria-label="Overlay allowlist decision for Present">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40.0" y="42.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="20" fill="#1b1b1b" text-anchor="start" font-weight="bold">IDXGISwapChain::Present (slot 8): who may sit in front of dxgi.dll?</text>
+<path d="M42,94 h206 v38 h-206 z" fill="#37b24d" opacity="0.92"/>
+<path d="M38.9,91.9 Q143.9,92.5 250.5,92.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M38.5,91.8 Q144.9,92.0 249.6,93.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M249.8,91.0 Q250.1,113.6 251.1,135.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M250.0,92.0 Q249.7,112.0 250.9,134.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M249.6,132.6 Q145.0,134.2 38.6,135.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M251.2,134.1 Q145.8,133.5 38.7,135.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M40.6,132.7 Q40.2,114.0 40.4,92.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M40.1,134.6 Q41.0,112.6 38.9,93.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="145.0" y="117.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">dxgi.dll vtable</text>
+<path d="M42,136 h206 v38 h-206 z" fill="#69db7c" opacity="0.92"/>
+<path d="M40.3,133.6 Q145.7,132.9 249.0,134.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M38.8,134.0 Q146.1,134.1 250.9,135.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M251.5,134.3 Q250.5,153.9 248.7,174.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M248.9,135.0 Q249.0,155.4 248.7,176.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M248.4,177.3 Q144.9,174.9 41.5,174.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M251.3,177.2 Q145.6,177.2 39.5,176.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M40.6,177.1 Q40.0,156.0 41.1,133.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M39.1,177.4 Q40.5,154.0 39.7,134.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="145.0" y="159.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">[8] Present</text>
+<path d="M42,178 h206 v38 h-206 z" fill="#a9e34b" opacity="0.92"/>
+<path d="M40.3,177.3 Q145.2,175.4 249.4,175.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M41.0,176.7 Q144.2,175.2 251.5,176.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M249.0,175.1 Q251.1,196.3 249.6,219.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M248.6,174.5 Q249.3,196.9 250.1,218.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M251.2,219.4 Q145.0,219.0 40.3,217.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M248.9,216.4 Q144.1,218.6 40.6,216.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M39.8,216.4 Q40.3,196.3 39.6,175.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M40.2,218.6 Q39.4,196.1 39.0,174.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="145.0" y="201.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">[13] ResizeBuffers</text>
+<path d="M332,120 h246 v66 h-246 z" fill="#e7f5ff" opacity="0.92"/>
+<path d="M329.3,118.5 Q454.4,118.5 578.6,118.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M330.7,117.9 Q454.1,117.3 580.4,117.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.9,117.8 Q580.4,152.5 581.3,188.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.4,118.7 Q580.1,153.8 580.1,188.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.4,189.0 Q454.3,189.0 330.3,186.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.6,189.3 Q454.1,188.9 331.3,187.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M330.7,188.1 Q331.2,153.3 329.2,118.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M329.5,187.8 Q329.9,152.5 329.3,116.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="455.0" y="149.4" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">inside dxgi.dll .text</text>
+<text x="455.0" y="165.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">and prologue == disk?</text>
+<path d="M250.6,154.7 Q289.5,155.1 330.0,153.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M250.4,154.9 Q289.2,155.2 330.0,153.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M315.2,161.5 Q322.1,156.4 329.2,153.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M314.5,161.1 Q322.8,155.4 330.9,152.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M315.5,147.5 Q321.8,151.0 331.3,152.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M314.2,146.1 Q322.6,150.9 331.2,154.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M662,102 h146 v38 h-146 z" fill="#69db7c" opacity="0.92"/>
+<path d="M661.1,99.4 Q735.0,99.1 810.8,99.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M659.7,99.6 Q734.2,100.5 809.8,99.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M808.7,100.6 Q809.9,121.4 810.0,143.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M809.1,100.6 Q809.5,121.4 810.6,142.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M809.5,140.7 Q735.0,143.1 659.5,140.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M809.0,142.4 Q735.9,142.8 659.1,143.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M660.4,140.7 Q659.8,119.9 661.3,101.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M660.9,140.5 Q660.3,120.4 658.8,99.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="735.0" y="125.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">genuine</text>
+<path d="M579.1,138.7 Q620.7,130.7 660.0,121.0" fill="none" stroke="#37b24d" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.3,137.4 Q619.1,129.9 660.0,121.0" fill="none" stroke="#37b24d" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M646.5,131.4 Q654.2,126.0 659.7,121.4" fill="none" stroke="#37b24d" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M646.9,130.7 Q654.4,126.1 659.1,120.8" fill="none" stroke="#37b24d" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M642.8,118.7 Q653.0,119.3 658.9,119.5" fill="none" stroke="#37b24d" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M643.1,117.5 Q652.4,120.0 659.9,119.8" fill="none" stroke="#37b24d" stroke-width="2.0" stroke-linecap="round"/>
+<text x="600.0" y="115.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#37b24d" text-anchor="start" font-weight="normal">yes</text>
+<path d="M332,260 h246 v66 h-246 z" fill="#e7f5ff" opacity="0.92"/>
+<path d="M330.6,258.0 Q455.3,257.4 580.1,257.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M329.4,256.7 Q455.6,256.8 578.7,256.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M578.8,257.8 Q580.1,292.0 580.6,327.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M581.4,259.0 Q580.4,293.1 581.6,327.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.3,327.8 Q455.9,327.6 328.5,328.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M578.6,327.8 Q454.0,328.3 329.2,329.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M329.4,326.8 Q329.5,292.7 330.5,257.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M329.5,328.9 Q329.5,292.6 329.1,256.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="455.0" y="289.4" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">follow jmp/thunks</text>
+<text x="455.0" y="305.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">-&gt; owning module</text>
+<path d="M454.7,188.1 Q454.1,221.4 455.0,258.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M454.7,188.9 Q456.6,222.8 455.0,258.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M449.0,244.1 Q451.6,249.9 454.2,258.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M447.8,244.3 Q450.8,250.3 455.4,258.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M461.5,242.6 Q458.1,250.8 456.1,259.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M462.9,241.9 Q458.0,250.5 455.9,256.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="465.0" y="230.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#d6336c" text-anchor="start" font-weight="normal">no</text>
+<path d="M332,400 h246 v88 h-246 z" fill="#e7f5ff" opacity="0.92"/>
+<path d="M330.4,397.4 Q454.3,397.6 580.1,398.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M329.3,398.4 Q456.0,398.2 580.2,397.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M581.6,399.2 Q580.5,442.8 578.6,490.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.8,398.8 Q579.1,445.2 579.2,490.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.3,489.0 Q453.9,490.7 329.8,490.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.6,490.1 Q453.9,489.2 330.6,488.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M331.6,489.6 Q330.8,443.7 329.8,397.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M330.3,490.8 Q329.0,445.0 328.9,398.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="455.0" y="432.3" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">name rule or signer rule?</text>
+<text x="455.0" y="448.6" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">WinVerifyTrust signer</text>
+<text x="455.0" y="464.8" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#1b1b1b" text-anchor="middle" font-weight="normal">(embedded or catalog)</text>
+<path d="M454.6,327.5 Q454.6,363.5 455.0,398.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M454.9,328.4 Q457.0,363.4 455.0,398.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M450.0,382.9 Q452.5,391.8 456.1,398.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M449.7,384.7 Q450.6,391.5 454.5,398.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M462.0,383.0 Q459.0,390.6 456.3,398.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M461.8,383.0 Q457.6,390.5 454.5,398.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M722,252 h286 v62 h-286 z" fill="#f8f9fa" opacity="0.92"/>
+<path d="M718.7,249.4 Q864.6,250.0 1008.8,249.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M718.5,251.6 Q864.6,249.7 1009.1,248.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1010.2,251.3 Q1010.2,281.9 1008.6,315.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.8,248.6 Q1010.8,282.4 1010.6,316.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1011.5,315.2 Q864.8,315.6 721.0,317.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.4,317.3 Q864.9,316.7 720.8,316.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M721.2,315.5 Q720.8,283.4 719.6,251.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M721.0,315.5 Q719.8,282.5 719.7,250.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="865.0" y="279.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">DiscordHook64.dll</text>
+<text x="865.0" y="294.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">signer "Discord Inc."</text>
+<path d="M1042,263 h146 v40 h-146 z" fill="#69db7c" opacity="0.92"/>
+<path d="M1040.4,259.6 Q1114.0,261.8 1188.7,260.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1041.0,261.8 Q1114.8,261.7 1190.7,261.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1190.8,259.5 Q1189.0,282.6 1189.2,303.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.9,260.0 Q1189.6,282.6 1190.1,303.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.7,306.2 Q1115.7,305.8 1040.5,305.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1188.8,306.3 Q1115.3,304.9 1039.1,306.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1040.4,304.6 Q1039.7,283.1 1041.6,262.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1041.2,306.4 Q1039.7,282.6 1039.5,259.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1115.0" y="287.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">allowed</text>
+<path d="M1010.1,282.9 Q1024.8,283.4 1040.0,283.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.0,283.1 Q1025.7,283.2 1040.0,283.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1026.7,290.1 Q1031.5,286.4 1040.1,282.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1026.9,288.4 Q1032.0,286.2 1040.4,283.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1024.6,275.2 Q1031.7,279.1 1038.7,284.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1025.4,276.5 Q1032.2,280.2 1039.9,281.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.1,444.2 Q651.3,364.8 720.0,283.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.9,445.4 Q648.9,364.3 720.0,283.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M715.1,299.3 Q718.1,290.1 719.1,281.5" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M715.7,299.8 Q718.6,290.3 719.0,282.2" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M705.5,288.3 Q712.4,285.9 721.0,284.6" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M705.1,290.4 Q712.1,286.1 719.7,284.2" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M722,336 h286 v62 h-286 z" fill="#f8f9fa" opacity="0.92"/>
+<path d="M718.8,334.3 Q866.1,333.4 1008.6,333.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M719.7,335.1 Q864.3,334.8 1010.3,334.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1010.8,335.0 Q1010.4,367.7 1009.6,399.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.8,334.8 Q1009.4,367.8 1008.6,398.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1010.9,399.6 Q865.6,400.5 720.6,400.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.6,399.4 Q864.4,399.1 720.9,399.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M721.5,399.3 Q720.8,367.4 721.5,334.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M718.8,399.5 Q718.9,366.5 720.3,335.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="865.0" y="363.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">TS3 module (libEGL.dll)</text>
+<text x="865.0" y="378.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">signer "TeamSpeak Systems GmbH"</text>
+<path d="M1042,347 h146 v40 h-146 z" fill="#69db7c" opacity="0.92"/>
+<path d="M1040.3,345.0 Q1115.9,344.6 1188.5,344.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1040.7,344.4 Q1115.0,345.0 1191.5,346.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.1,344.5 Q1189.5,366.1 1189.9,388.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1188.4,343.8 Q1190.3,367.5 1189.8,389.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.6,389.4 Q1115.6,389.6 1039.3,389.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1188.5,389.7 Q1115.8,389.6 1040.2,390.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1039.4,390.5 Q1038.9,365.8 1039.5,345.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1040.8,388.4 Q1039.3,367.0 1038.7,345.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1115.0" y="371.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">allowed</text>
+<path d="M1009.1,366.1 Q1023.6,366.4 1040.0,367.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.3,367.9 Q1025.7,368.1 1040.0,367.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1023.9,372.0 Q1033.1,369.8 1038.9,366.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1026.8,374.6 Q1032.8,370.9 1040.3,367.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1025.8,361.1 Q1033.8,364.8 1041.1,368.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1026.9,359.8 Q1032.8,363.9 1039.5,368.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.0,445.2 Q649.5,404.0 720.0,367.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.2,445.6 Q649.8,404.5 720.0,367.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M711.6,380.2 Q714.2,372.3 721.0,368.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M709.3,379.1 Q714.1,373.5 719.0,367.1" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M705.0,369.5 Q711.6,366.7 720.2,368.2" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M705.0,368.6 Q712.1,366.9 719.6,365.7" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M722,420 h286 v62 h-286 z" fill="#f8f9fa" opacity="0.92"/>
+<path d="M721.5,417.1 Q865.8,417.5 1009.3,418.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M719.4,416.7 Q865.5,419.0 1011.0,417.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.5,416.5 Q1009.1,450.5 1011.6,485.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.5,418.1 Q1010.1,450.9 1009.5,485.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1010.8,485.6 Q864.2,483.5 720.1,483.4" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.5,483.0 Q865.4,485.1 718.8,484.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M721.0,482.4 Q720.8,450.6 718.7,417.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M718.6,484.6 Q720.8,451.3 721.2,417.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="865.0" y="447.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">DiscordHook64.dll (copy)</text>
+<text x="865.0" y="462.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">unsigned impostor</text>
+<path d="M1042,431 h146 v40 h-146 z" fill="#ff8787" opacity="0.92"/>
+<path d="M1039.0,428.3 Q1115.0,429.9 1191.1,428.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1039.1,428.8 Q1115.6,428.0 1190.1,428.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1191.1,428.4 Q1189.0,450.0 1189.5,473.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.2,428.9 Q1190.4,450.9 1191.1,473.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1190.7,474.3 Q1114.4,472.6 1039.4,472.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1190.1,473.8 Q1114.4,473.1 1041.2,474.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1038.7,473.9 Q1041.0,451.0 1038.6,427.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1041.0,472.2 Q1040.4,451.5 1040.8,428.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1115.0" y="455.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">FOREIGN</text>
+<path d="M1009.0,451.5 Q1025.6,450.5 1040.0,451.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.8,450.3 Q1026.2,450.0 1040.0,451.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1025.0,457.9 Q1032.0,455.0 1040.1,451.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1024.0,457.5 Q1033.0,454.2 1040.1,449.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1024.8,443.2 Q1031.5,448.9 1038.7,450.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1025.4,445.3 Q1033.6,448.5 1040.6,451.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.8,444.7 Q650.0,448.9 720.0,451.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.5,445.7 Q648.3,448.7 720.0,451.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M705.4,456.3 Q713.2,454.2 719.5,450.1" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M703.8,458.5 Q711.4,452.9 720.1,452.4" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M706.4,442.4 Q712.8,447.8 720.3,449.7" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M706.9,444.7 Q711.8,446.9 718.8,450.3" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M722,504 h286 v62 h-286 z" fill="#f8f9fa" opacity="0.92"/>
+<path d="M719.5,501.6 Q864.7,501.3 1010.9,503.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M719.0,503.5 Q864.3,502.4 1011.1,502.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1008.6,502.5 Q1010.6,534.6 1008.5,569.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.0,500.7 Q1011.2,535.7 1010.7,569.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.4,568.4 Q865.5,568.0 719.5,566.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1010.6,568.6 Q864.9,568.1 719.4,567.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M720.7,568.0 Q720.6,536.0 718.5,501.9" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M720.1,567.9 Q720.0,535.1 719.7,502.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="865.0" y="531.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">attacker.dll</text>
+<text x="865.0" y="546.7" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="12" fill="#1b1b1b" text-anchor="middle" font-weight="normal">unsigned, no rule</text>
+<path d="M1042,515 h146 v40 h-146 z" fill="#ff8787" opacity="0.92"/>
+<path d="M1039.5,514.2 Q1114.6,513.7 1191.4,513.7" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1041.1,511.5 Q1114.0,513.8 1190.8,513.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1188.4,514.3 Q1189.7,534.5 1189.6,557.8" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.3,513.2 Q1189.2,535.6 1189.2,556.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1189.4,556.6 Q1115.3,556.2 1039.6,556.6" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1190.8,557.0 Q1114.4,556.1 1041.0,556.1" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1038.5,558.5 Q1041.2,534.0 1039.5,513.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1041.4,558.4 Q1039.8,534.3 1040.0,513.2" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1115.0" y="539.9" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="14" fill="#1b1b1b" text-anchor="middle" font-weight="normal">FOREIGN</text>
+<path d="M1009.8,535.5 Q1025.4,534.9 1040.0,535.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1009.2,535.7 Q1025.6,534.3 1040.0,535.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1024.1,540.4 Q1033.3,538.4 1038.6,535.5" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1026.8,541.6 Q1032.1,539.0 1039.6,534.3" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1024.8,527.6 Q1032.4,532.0 1039.8,534.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1024.0,529.0 Q1033.0,531.9 1040.7,534.0" fill="none" stroke="#1b1b1b" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M580.2,445.4 Q649.1,491.0 720.0,535.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M579.1,444.4 Q649.3,489.2 720.0,535.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M704.4,531.6 Q713.0,533.5 720.8,535.2" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M704.0,532.8 Q712.1,534.0 718.8,535.6" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M711.0,520.3 Q714.6,527.7 719.3,534.7" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M712.2,521.9 Q716.1,528.0 720.8,535.0" fill="none" stroke="#868e96" stroke-width="2.0" stroke-linecap="round"/>
+<text x="40.0" y="560.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#d6336c" text-anchor="start" font-weight="normal">A name alone is never trusted: the impostor is the attacker DLL renamed to DiscordHook64.dll.</text>
+<text x="40.0" y="582.0" font-family="'Segoe Print','Comic Sans MS','Chalkboard SE','Bradley Hand',cursive" font-size="13" fill="#d6336c" text-anchor="start" font-weight="normal">TeamSpeak 3 ships no Present hook, so its rule is signer-only: any module signed by TeamSpeak Systems GmbH.</text>
+</svg>
