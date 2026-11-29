@@ -434,6 +434,19 @@ std::optional<std::wstring> find_teamspeak_module()
     return std::nullopt;
 }
 
+std::string display_path(const std::wstring& path)
+{
+    const std::pair<const wchar_t*, const wchar_t*> roots[] = {{L"LOCALAPPDATA", L"%LOCALAPPDATA%"}, {L"ProgramFiles", L"%ProgramFiles%"}};
+    for (const auto& [variable, token] : roots) {
+        wchar_t value[MAX_PATH]{};
+        DWORD length = GetEnvironmentVariableW(variable, value, MAX_PATH);
+        if (length && length < MAX_PATH && path.size() > length && vtguard::iequals(std::wstring_view(path).substr(0, length), value)) {
+            return vtguard::narrow(token + path.substr(length));
+        }
+    }
+    return vtguard::narrow(vtguard::file_name_of(path));
+}
+
 void simulate_installed_overlay(IDXGISwapChain* chain, const vtguard::dxgi::swapchain_inspector& inspector, const std::optional<std::wstring>& path,
                                 std::string_view product)
 {
@@ -441,6 +454,9 @@ void simulate_installed_overlay(IDXGISwapChain* chain, const vtguard::dxgi::swap
         say("  {}: not installed on this machine, skipped", product);
         return;
     }
+    say("  {} (real install): {}", product, display_path(*path));
+    vtguard::authenticode::signature on_disk = vtguard::authenticode::verify_file(*path);
+    say("    file on disk: {}", vtguard::authenticode::describe(on_disk));
     HMODULE module = LoadLibraryExW(path->c_str(), nullptr, DONT_RESOLVE_DLL_REFERENCES);
     auto view = vtguard::module_view::from_handle(module);
     if (!view) {
@@ -448,7 +464,7 @@ void simulate_installed_overlay(IDXGISwapChain* chain, const vtguard::dxgi::swap
         return;
     }
     vtguard::address detour = view->base() + vtguard::nt_headers_of(view->base())->OptionalHeader.AddressOfEntryPoint;
-    say("  {}: {} mapped without running it, Present pointed into its code", product, view->name());
+    say("    mapped without running it, Present pointed into its code");
     vtguard::write_result installed = vtguard::exchange_pointer(present_slot_of(chain), vtguard::from_address<const void>(detour));
     vtguard::dxgi::slot_report slot = inspector.inspect(chain).slots.front();
     vtguard::exchange_pointer(present_slot_of(chain), vtguard::from_address<const void>(installed.previous));
