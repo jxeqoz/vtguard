@@ -1,14 +1,14 @@
 
 == layout of a real runtime vtable: std::runtime_error (MSVC x64) ==
-  object 0x98f9cff920 [private PAGE_READWRITE, no module] type class std::runtime_error (.?AVruntime_error@std@@)
+  object 0x259fdffca0 [private PAGE_READWRITE, no module] type class std::runtime_error (.?AVruntime_error@std@@)
   the vtable belongs to victim.exe and that module is on disk: this is the anticheat protecting its own image
   hierarchy:
     .?AVruntime_error@std@@      mdisp=0 pdisp=-1 vdisp=0
     .?AVexception@std@@          mdisp=0 pdisp=-1 vdisp=0
-  +0x00 vptr -> victim.exe+0x40bf0 [.rdata]
-        vtable[-1] COL victim.exe+0x63428 [.rdata] signature=1 offset=0x0 pSelf rva=0x63428
+  +0x00 vptr -> victim.exe+0x41bf0 [.rdata]
+        vtable[-1] COL victim.exe+0x644a8 [.rdata] signature=1 offset=0x0 pSelf rva=0x644a8
         [0] victim.exe+0x1dab0 [.text]  (scalar deleting destructor)
-        [1] victim.exe+0x38ee0 [.text]  (what)
+        [1] victim.exe+0x39310 [.text]  (what)
 
 == 1. baseline snapshot of the real runtime vtable ==
   protected 1 subobject vtable(s) and their vptr slot(s)
@@ -19,52 +19,52 @@
 == 2. vtable entry patch into a loaded module ==
   attacker overwrote slot 1 (what) with a pointer into attacker.dll
   verify: 3 finding(s)
-    [entry_outside_module] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x38ee0 [.text] (not in an executable section of victim.exe)
-    [entry_changed] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x38ee0 [.text]
-    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x38ee0 [.text]
+    [entry_outside_module] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x39310 [.text] (not in an executable section of victim.exe)
+    [entry_changed] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x39310 [.text]
+    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x39310 [.text]
   PASS entry outside the owning module detected
   PASS snapshot difference detected
   PASS disk image difference detected
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vftable entry slot 1: attacker.dll+0x10f0 [.text] -> victim.exe+0x38ee0 [.text]
+    runtime_error+0x0 vftable entry slot 1: attacker.dll+0x10f0 [.text] -> victim.exe+0x39310 [.text]
   PASS restored from snapshot, what() callable again
 
 == 3. entry patch into private executable memory, page left writable ==
   slot 1 now points at a stub in unbacked PAGE_EXECUTE_READWRITE memory
   verify: 4 finding(s)
-    [entry_outside_module] runtime_error+0x0 vftable slot 1: 0x267416b0000 [private PAGE_EXECUTE_READWRITE, no module], expected victim.exe+0x38ee0 [.text] (not in an executable section of victim.exe)
-    [entry_changed] runtime_error+0x0 vftable slot 1: 0x267416b0000 [private PAGE_EXECUTE_READWRITE, no module], expected victim.exe+0x38ee0 [.text]
-    [table_writable] runtime_error+0x0 vftable (page victim.exe+0x40000 [.rdata] is PAGE_READWRITE)
-    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: 0x267416b0000 [private PAGE_EXECUTE_READWRITE, no module], expected victim.exe+0x38ee0 [.text]
+    [entry_outside_module] runtime_error+0x0 vftable slot 1: 0x16edad90000 [private PAGE_EXECUTE_READWRITE, no module], expected victim.exe+0x39310 [.text] (not in an executable section of victim.exe)
+    [entry_changed] runtime_error+0x0 vftable slot 1: 0x16edad90000 [private PAGE_EXECUTE_READWRITE, no module], expected victim.exe+0x39310 [.text]
+    [table_writable] runtime_error+0x0 vftable (page victim.exe+0x41000 [.rdata] is PAGE_READWRITE)
+    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: 0x16edad90000 [private PAGE_EXECUTE_READWRITE, no module], expected victim.exe+0x39310 [.text]
   PASS relay stub in unbacked memory detected
   PASS writable vtable page detected
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vftable entry slot 1: 0x267416b0000 [private PAGE_EXECUTE_READWRITE, no module] -> victim.exe+0x38ee0 [.text]
+    runtime_error+0x0 vftable entry slot 1: 0x16edad90000 [private PAGE_EXECUTE_READWRITE, no module] -> victim.exe+0x39310 [.text]
   page protection after repair: PAGE_READONLY
   PASS restored from disk and re-protected
 
 == 4. vptr swap to a shadow vtable (VMT copy on the heap) ==
-  vptr now 0x267411cdd38 [private PAGE_READWRITE, no module]
+  vptr now 0x16eda87ea38 [private PAGE_READWRITE, no module]
   RTTI through the copied vtable[-1] still reads class std::runtime_error (ok)
   verify: 2 finding(s)
-    [vptr_outside_image] runtime_error+0x0: 0x267411cdd38 [private PAGE_READWRITE, no module], expected victim.exe+0x40bf0 [.rdata] (vptr does not point into any loaded image)
-    [vptr_changed] runtime_error+0x0: 0x267411cdd38 [private PAGE_READWRITE, no module], expected victim.exe+0x40bf0 [.rdata]
+    [vptr_outside_image] runtime_error+0x0: 0x16eda87ea38 [private PAGE_READWRITE, no module], expected victim.exe+0x41bf0 [.rdata] (vptr does not point into any loaded image)
+    [vptr_changed] runtime_error+0x0: 0x16eda87ea38 [private PAGE_READWRITE, no module], expected victim.exe+0x41bf0 [.rdata]
   PASS vptr outside any image detected
   PASS vptr change detected
-  genuine vtable located from RTTI in the file on disk: victim.exe+0x40bf0 [.rdata]
+  genuine vtable located from RTTI in the file on disk: victim.exe+0x41bf0 [.rdata]
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vptr: 0x267411cdd38 [private PAGE_READWRITE, no module] -> victim.exe+0x40bf0 [.rdata]
+    runtime_error+0x0 vptr: 0x16eda87ea38 [private PAGE_READWRITE, no module] -> victim.exe+0x41bf0 [.rdata]
   PASS vptr restored to the genuine vtable
 
 == 5. vptr swap to another genuine vtable (type confusion) ==
-  vptr now victim.exe+0x40bd8 [.rdata] RTTI reads class std::logic_error
+  vptr now victim.exe+0x41bd8 [.rdata] RTTI reads class std::logic_error
   verify: 2 finding(s)
-    [vptr_changed] runtime_error+0x0: victim.exe+0x40bd8 [.rdata], expected victim.exe+0x40bf0 [.rdata]
-    [rtti_type_mismatch] runtime_error+0x0: victim.exe+0x40bd8 [.rdata] (vtable says class std::logic_error at +0x0, expected .?AVruntime_error@std@@ at +0x0)
+    [vptr_changed] runtime_error+0x0: victim.exe+0x41bd8 [.rdata], expected victim.exe+0x41bf0 [.rdata]
+    [rtti_type_mismatch] runtime_error+0x0: victim.exe+0x41bd8 [.rdata] (vtable says class std::logic_error at +0x0, expected .?AVruntime_error@std@@ at +0x0)
   PASS location checks alone are fooled (vptr is in .rdata)
   PASS RTTI type mismatch detected
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vptr: victim.exe+0x40bd8 [.rdata] -> victim.exe+0x40bf0 [.rdata]
+    runtime_error+0x0 vptr: victim.exe+0x41bd8 [.rdata] -> victim.exe+0x41bf0 [.rdata]
   PASS vptr restored
 
 == 6. hook installed before the snapshot (redirect inside the same module) ==
@@ -74,56 +74,56 @@
   PASS memory-only checks miss it, as expected
   with ground truth from disk:
   verify: 1 finding(s)
-    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: victim.exe+0x1dab0 [.text], expected victim.exe+0x38ee0 [.text]
+    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: victim.exe+0x1dab0 [.text], expected victim.exe+0x39310 [.text]
   PASS disk image comparison catches it
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vftable entry slot 1: victim.exe+0x1dab0 [.text] -> victim.exe+0x38ee0 [.text]
+    runtime_error+0x0 vftable entry slot 1: victim.exe+0x1dab0 [.text] -> victim.exe+0x39310 [.text]
   PASS restored from the relocated disk image
 
 == 7. vtable intact, target function inline-hooked ==
-  victim.exe+0x38ee0 [.text] now starts with mov rax, imm64; jmp rax
+  victim.exe+0x39310 [.text] now starts with mov rax, imm64; jmp rax
   memory-only checks:
   verify: clean
   with code comparison against disk:
   verify: 1 finding(s)
-    [code_differs_from_disk] runtime_error+0x0 vftable slot 1: victim.exe+0x38ee0 [.text] (byte +1 differs from disk, code now flows to attacker.dll+0x10e0 [.text])
+    [code_differs_from_disk] runtime_error+0x0 vftable slot 1: victim.exe+0x39310 [.text] (byte +1 differs from disk, code now flows to attacker.dll+0x10e0 [.text])
   PASS inline hook found only by code comparison
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vftable code of slot 1: attacker.dll+0x10e0 [.text] -> victim.exe+0x38ee0 [.text]
+    runtime_error+0x0 vftable code of slot 1: attacker.dll+0x10e0 [.text] -> victim.exe+0x39310 [.text]
   PASS prologue restored from disk, what() unchanged
 
 == 8. watchdog vs. a thread that keeps re-hooking ==
-  attacker re-hooks: 29
-  watchdog passes: 31, detections: 29, slot writes: 29
+  attacker re-hooks: 42
+  watchdog passes: 44, detections: 42, slot writes: 42
   verify: clean
   PASS watchdog repaired concurrent re-hooks
   PASS table clean after the attacker stops
 
 == 9. PAGE_GUARD + vectored handler write trap ==
   a) object placed on its own page, vptr slot watched
-    trap: read of 0x267416c0000 [private PAGE_READWRITE, no module] by attacker.dll!attack_shadow_vmt+0x1a [.text] on thread 15504
-    trap: write of 0x267416c0000 [private PAGE_READWRITE, no module] by attacker.dll!attack_shadow_vmt+0x72 [.text] on thread 15504
+    trap: read of 0x16edada0000 [private PAGE_READWRITE, no module] by attacker.dll!attack_shadow_vmt+0x1a [.text] on thread 15596
+    trap: write of 0x16edada0000 [private PAGE_READWRITE, no module] by attacker.dll!attack_shadow_vmt+0x72 [.text] on thread 15596
   verify: 2 finding(s)
-    [vptr_outside_image] guarded runtime_error+0x0: 0x267411cdd58 [private PAGE_READWRITE, no module], expected victim.exe+0x40bf0 [.rdata] (vptr does not point into any loaded image)
-    [vptr_changed] guarded runtime_error+0x0: 0x267411cdd58 [private PAGE_READWRITE, no module], expected victim.exe+0x40bf0 [.rdata]
+    [vptr_outside_image] guarded runtime_error+0x0: 0x16eda87e878 [private PAGE_READWRITE, no module], expected victim.exe+0x41bf0 [.rdata] (vptr does not point into any loaded image)
+    [vptr_changed] guarded runtime_error+0x0: 0x16eda87e878 [private PAGE_READWRITE, no module], expected victim.exe+0x41bf0 [.rdata]
   repair: 1 write(s), 0 failure(s)
-    guarded runtime_error+0x0 vptr: 0x267411cdd58 [private PAGE_READWRITE, no module] -> victim.exe+0x40bf0 [.rdata]
+    guarded runtime_error+0x0 vptr: 0x16eda87e878 [private PAGE_READWRITE, no module] -> victim.exe+0x41bf0 [.rdata]
   PASS trap names attacker.dll as the writer of the vptr
   PASS guarded object repaired
   b) vtable page in .rdata watched
-    trap: read of victim.exe+0x40bf8 [.rdata] by attacker.dll!attack_patch_entry+0xa [.text] on thread 15504
+    trap: read of victim.exe+0x41bf8 [.rdata] by attacker.dll!attack_patch_entry+0xa [.text] on thread 15596
     guard bit still present after the attack: yes (attacker restored the old protection)
   verify: 3 finding(s)
-    [entry_outside_module] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x38ee0 [.text] (not in an executable section of victim.exe)
-    [entry_changed] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x38ee0 [.text]
-    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x38ee0 [.text]
+    [entry_outside_module] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x39310 [.text] (not in an executable section of victim.exe)
+    [entry_changed] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x39310 [.text]
+    [entry_differs_from_disk] runtime_error+0x0 vftable slot 1: attacker.dll+0x10f0 [.text], expected victim.exe+0x39310 [.text]
   repair: 1 write(s), 0 failure(s)
-    runtime_error+0x0 vftable entry slot 1: attacker.dll+0x10f0 [.text] -> victim.exe+0x38ee0 [.text]
+    runtime_error+0x0 vftable entry slot 1: attacker.dll+0x10f0 [.text] -> victim.exe+0x39310 [.text]
   PASS trap reports attacker.dll touching the vtable page
   PASS vtable repaired
 
 == 10. real DXGI swap chain: IDXGISwapChain::Present / ResizeBuffers ==
-  D3D11 hardware device, swap chain 0x267435ec540 [private PAGE_READWRITE, no module]
+  D3D11 hardware device, swap chain 0x16eda95b400 [private PAGE_READWRITE, no module]
   dxgi.dll: embedded signature, signer "Microsoft Windows"
   overlay allowlist:
     DiscordHook64.dll          signer: Discord Inc.
@@ -156,11 +156,15 @@
   PASS Present restored from dxgi.dll on disk, hook no longer called
 
 == 12. real overlays: Discord and TeamSpeak 3 ==
-  Discord: DiscordHook64.dll mapped without running it, Present pointed into its code
+  Discord (real install): %LOCALAPPDATA%\Discord\app-1.0.9270\modules\discord_hook-1\discord_hook\dcbb79e1f531ef\DiscordHook64.dll
+    file on disk: embedded signature, signer "Discord Inc."
+    mapped without running it, Present pointed into its code
     [ 8] Present       DiscordHook64.dll+0xdbb80 [.text] -> allowed overlay
          vtable slot redirected, DiscordHook64.dll, embedded signature, signer "Discord Inc."
   PASS Discord accepted by the allowlist
-  TeamSpeak 3: libEGL.dll mapped without running it, Present pointed into its code
+  TeamSpeak 3 (real install): %ProgramFiles%\TeamSpeak 3 Client\libEGL.dll
+    file on disk: embedded signature, signer "TeamSpeak Systems GmbH"
+    mapped without running it, Present pointed into its code
     [ 8] Present       libEGL.dll!eglGetProcAddress+0x390 [.text] -> allowed overlay
          vtable slot redirected, libEGL.dll, embedded signature, signer "TeamSpeak Systems GmbH"
   PASS TeamSpeak 3 accepted by the allowlist
